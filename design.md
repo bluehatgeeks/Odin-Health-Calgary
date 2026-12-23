@@ -259,6 +259,24 @@ Class `.faq-item` uses native `<details>/<summary>`. Hover triggers open; mousel
 
 ---
 
+### 5.9b Canadian Lab Requisition Checklist
+
+Used on `/low-testosterone-labs-to-ask-for` inside `#canada-test` (`#canada-checklist.ca-chk-card`).
+
+```
+.ca-chk-card — dark card surface, max-width 820px
+.ca-chk-head / .ca-chk-actions / .ca-chk-btn — title row with Copy + Print buttons
+.ca-chk-grid — 2 columns (Core four / Root-cause); collapses at ≤720px
+.ca-chk-list — marker checklist (`[ ]` via ::before)
+.ca-chk-prep — lab-day prep note with calculator + .booking-trigger links
+```
+
+Copy (`#ca-chk-copy`) and Print (`#ca-chk-print`) use page-local vanilla JS. `@media print` isolates `#canada-checklist` for printing. Keep CSS immediately before `/*odin-bgfix1204*/`.
+
+Page-updated line (`.page-updated` + `<time datetime>`) sits under the hero `h1` when an article date is shown.
+
+---
+
 ### 5.10 Hero Image
 
 Class pattern: `.hero-image-wrapper` containing two `<img>` tags:
