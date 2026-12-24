@@ -54,3 +54,6 @@ Step 'Free vs Total Testosterone': step id a54b1902-0f7a-428f-895b-3b26b5aaf3c8,
 
 ## 2026-11-20 cal1120 (LIVE)
 Calgary wording cleanup (Option A). A4 sentence: link text now "Alberta lab ranges page", still to /trt-clinic-calgary, data-cta fvt_calgary_link unchanged. dateModified 2026-11-20. page.html = the live Custom Code paste (925 lines, md5 4317f26b). Backups *.bak-cal1120.
+
+## 2026-12-24 units1224 (LIVE mirror)
+Mirrored live Custom Code into `page.html`: meta description mentions Canadian nmol/L / US ng/dL conversion table; JSON-LD `dateModified` 2026-12-24; `.ut-panel` / `.ut-grid` / `.ut-card` / `.ut-wrap` / `.ut-table` CSS (with `@media (max-width:640px)` `table-layout:fixed`) immediately before `/*odin-bgfix1204*/` (preserved once); `#unit-table` inside `#units` (Total T 8 rows 8.0-25.0 nmol/L, Free T 6 rows 175-550 pmol/L, `units_table_labs_link` / `units_table_calc_link` / `units_table_book_call`); FAQ `#faq-nmol-to-ngdl` visible + FAQPage JSON-LD (7 == 7). Visible Last updated line remains November 23, 2026. Pure ASCII.

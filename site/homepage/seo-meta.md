@@ -110,8 +110,9 @@ Targets: title <= 60 chars, description <= 160 chars. Slugs verified live (200 +
 
 ## Free vs Total Testosterone  `/free-vs-total-testosterone`
 - Title (54): Free vs Total Testosterone and SHBG | Odin Health Lab
-- Description (150): Free vs total testosterone: how SHBG and albumin bind T, normal free T levels, calculated vs dialysis tests and what men in Canada and the USA can do.
-- Note: NEW answer-style page (not yet published). Target query: "free vs total testosterone" / "what is free testosterone" / "SHBG and testosterone" / "normal free testosterone men" / "total testosterone normal but symptoms". No /owen-lowt links by design; CTAs use the booking modal. Never claims Odin prescribes TRT or any drug. Doctors only in FAQ about working with medical doctors.
+- Description (164): Free vs total testosterone: how SHBG binds T, Canadian nmol/L to US ng/dL & pmol/L to pg/mL conversion table, normal free T ranges and calculated vs dialysis tests.
+- Previous (live until units1224 2026-12-24): Description (150) Free vs total testosterone: how SHBG and albumin bind T, normal free T levels, calculated vs dialysis tests and what men in Canada and the USA can do.
+- Note: Target query: "free vs total testosterone" / "what is free testosterone" / "SHBG and testosterone" / "normal free testosterone men" / "total testosterone normal but symptoms" / "nmol/L to ng/dL". No /owen-lowt links by design; CTAs use the booking modal. Never claims Odin prescribes TRT or any drug. Doctors only in FAQ about working with medical doctors.
 
 ## TRT Side Effects  `/trt-side-effects`
 - Title (60): TRT Side Effects: Full List and Lab Tests | Odin Health Lab
