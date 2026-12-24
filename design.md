@@ -259,6 +259,23 @@ Class `.faq-item` uses native `<details>/<summary>`. Hover triggers open; mousel
 
 ---
 
+### 5.9c Testosterone Unit Conversion Table
+
+Used on `/free-vs-total-testosterone` inside `#units` (`#unit-table.ut-panel`).
+
+```
+.ut-panel — bordered panel with answer-tag + h3 + lead
+.ut-grid — auto-fit card grid (minmax 290px); 1 col at ≤640px
+.ut-card — Total T / Free T table cards (container-type: inline-size)
+.ut-wrap — horizontally scrollable region (tabindex=0, role=region)
+.ut-table — sticky thead; .ut-us (US unit) + .ut-ctx (context) cells
+@media (max-width:640px) — table-layout:fixed + wrap so columns stay readable
+```
+
+Keep CSS immediately before `/*odin-bgfix1204*/`. CTAs: `units_table_labs_link`, `units_table_calc_link`, `units_table_book_call` (`.booking-trigger`). FAQ twin: `#faq-nmol-to-ngdl` (visible + FAQPage JSON-LD).
+
+---
+
 ### 5.10 Hero Image
 
 Class pattern: `.hero-image-wrapper` containing two `<img>` tags:
