@@ -259,6 +259,41 @@ Class `.faq-item` uses native `<details>/<summary>`. Hover triggers open; mousel
 
 ---
 
+### 5.9b Canadian Lab Requisition Checklist
+
+Used on `/low-testosterone-labs-to-ask-for` inside `#canada-test` (`#canada-checklist.ca-chk-card`).
+
+```
+.ca-chk-card — dark card surface, max-width 820px
+.ca-chk-head / .ca-chk-actions / .ca-chk-btn — title row with Copy + Print buttons
+.ca-chk-grid — 2 columns (Core four / Root-cause); collapses at ≤720px
+.ca-chk-list — marker checklist (`[ ]` via ::before)
+.ca-chk-prep — lab-day prep note with calculator + .booking-trigger links
+.ca-chk-units — 1-line cross-link under prep to `/free-vs-total-testosterone#unit-table` (`data-cta="checklist_unit_table_link"`)
+```
+
+Copy (`#ca-chk-copy`) and Print (`#ca-chk-print`) use page-local vanilla JS. `@media print` isolates `#canada-checklist` for printing. Keep checklist CSS, then jump-strip CSS, immediately before `/*odin-bgfix1204*/`.
+
+Page-updated line (`.page-updated` + `<time datetime>`) sits under the hero `h1` when an article date is shown.
+
+---
+
+### 5.9c Two-Path Labs Jump Strip
+
+Used on `/low-testosterone-labs-to-ask-for` as `#labs-jump-strip` (`.ljs-section`) directly under the hero `</section>` and above `<!-- TIMING -->`.
+
+```
+.ljs-section / .ljs-strip — compact card strip on --card-bg
+.ljs-head / .ljs-kicker / .ljs-title — "Start where you are" / path question
+.ljs-grid — 2 columns; collapses to 1 below 820px
+.ljs-card / .ljs-ico-wrap / .ljs-btn — path cards with ≥44px tap targets
+.ljs-pulse-dot / .ljs-needle — inline SVG motion; paused via [data-live].is-paused + prefers-reduced-motion
+```
+
+CTAs: `#canada-checklist` (`hero_jump_checklist`), `/testosterone-calculator` (`hero_jump_calc`), `.booking-trigger` (`hero_jump_book_call`). Scope all rules under `.pg .ljs-*`.
+
+---
+
 ### 5.10 Hero Image
 
 Class pattern: `.hero-image-wrapper` containing two `<img>` tags:

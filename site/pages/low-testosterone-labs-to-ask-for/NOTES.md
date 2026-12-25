@@ -46,3 +46,9 @@ Keep reading gained a 6th card "Free vs total testosterone" (data-cta related_fr
 
 ## 2026-11-20 ustest1120 (LIVE)
 Added H2 section "How to get a testosterone test in the US" (Quest \$69 + \$6 physician fee, Labcorp OnDemand \$69 total / \$159 comprehensive, Everlywell \$69 home kit, doctor/telehealth order) after the Canada section, FAQ "How can I get my testosterone tested in the US without a doctor visit?" (visible + JSON-LD, 9 FAQs), 4 sources, dateModified 2026-11-20. page.html = the live Custom Code paste (1556 lines).
+
+## 2026-12-23 canada checklist (LIVE mirror)
+Mirrored live Custom Code into `page.html`: dateModified + visible Last updated to 2026-12-23; `.ca-chk-card` CSS + print rules before `/*odin-bgfix1204*/`; `#canada-checklist` inside `#canada-test` (Copy/Print, core four + root-cause columns, LifeLabs/Dynacare/APL prep, calculator + booking links); FAQ "What should I put on a testosterone blood test requisition in Canada?" (visible + JSON-LD, 10 FAQs); `#ca-chk-copy` / `#ca-chk-print` handlers before the timeline script.
+
+## 2026-12-25 jump1225 (LIVE mirror)
+Mirrored live Custom Code (`page.html`, 1775 lines, md5 `8a9c273a7d5488fb608bd516a42b7247`): `#labs-jump-strip` two-path jump under hero (checklist SVG -> `#canada-checklist`, dial SVG -> calculator + `.booking-trigger`); `.ca-chk-units` cross-link to `/free-vs-total-testosterone#unit-table` (`checklist_unit_table_link`); `dateModified` + visible Last updated to 2026-12-25. Pure ASCII; 10 FAQs == 10 JSON-LD; `/*odin-bgfix1204*/` once.
