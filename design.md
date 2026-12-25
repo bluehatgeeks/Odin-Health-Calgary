@@ -259,6 +259,21 @@ Class `.faq-item` uses native `<details>/<summary>`. Hover triggers open; mousel
 
 ---
 
+### 5.9d Telehealth Handoff Callout
+
+Used on `/trt-clinic-calgary` as `#telehealth-handoff` (`.th-handoff`) in the hero, above the fold (sprint #171 / handoff1225).
+
+```
+.th-handoff — card on --card-bg with lime border; 2-col grid (copy | actions); collapses to 1-col ≤860px
+.th-handoff-head / .th-handoff-badge / .th-handoff-svg — badge row with pulse marker SVG
+.th-handoff-pulse — compositor-only scale/opacity pulse; paused via prefers-reduced-motion
+.th-handoff-actions / .th-handoff-links — primary booking CTA + text links
+```
+
+CTAs: `.booking-trigger` (`telehealth_handoff_book_call`), `/online-mens-health-clinic#provinces-coverage` (`telehealth_handoff_online_link`), `/trt-cost-canada-vs-usa#mid-cost-cta` (`telehealth_handoff_cost_link`). Scope rules under `.pg .th-handoff*`.
+
+---
+
 ### 5.10 Hero Image
 
 Class pattern: `.hero-image-wrapper` containing two `<img>` tags:
