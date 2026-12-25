@@ -259,6 +259,22 @@ Class `.faq-item` uses native `<details>/<summary>`. Hover triggers open; mousel
 
 ---
 
+### 5.9e Three-Column Compare Table + Five-Year Cost
+
+Used on `/natural-alternative-to-trt` (sprint #175 + #172 / alt1225). Extends the existing `.cmp` / `.cmp-card` comparison table pattern (2-col natural protocol vs TRT) with a 3-column variant and a follow-on cost section.
+
+```
+.cmp--3col — table modifier; first-column width 18% (vs 22% on 2-col .cmp)
+.cmp-actions — flex row under the table for booking + secondary CTAs
+.cmp-note — optional small supporting line under actions
+#compare — 3-col table: Root-cause natural protocol (Odin) | Clomid/enclomiphene (SERMs) | TRT
+#five-year-cost — 2-col .cmp (3 rows): 5 years private-clinic TRT vs investigating root causes first
+```
+
+CTAs: `.booking-trigger` (`compare_book_call`, `five_year_cost_book_call`), `/testosterone-calculator` (`compare_calc_link`), `/trt-cost-canada-vs-usa#mid-cost-cta` (`five_year_cost_breakdown_link`). Key takeaways also keep `/online-mens-health-clinic` (`takeaways_online_clinic_link`). Scope under `.pg .cmp*`. Mobile: existing `@media (max-width:680px)` stacked `.cmp` rules apply to both 2-col and 3-col. Keep compare CSS immediately before `/*odin-bgfix1204*/`.
+
+---
+
 ### 5.10 Hero Image
 
 Class pattern: `.hero-image-wrapper` containing two `<img>` tags:
